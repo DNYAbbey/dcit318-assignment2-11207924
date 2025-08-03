@@ -50,11 +50,11 @@ class Program
     static void Main()
     {
         // Create a circle with radius 5
-        Shape circle = new Circle(5);
+        Shape circle = new Circle(8);
         Console.WriteLine($"Area of Circle: {circle.GetArea():F2}");
 
         // Create a rectangle with width 4 and height 6
-        Shape rectangle = new Rectangle(4, 6);
+        Shape rectangle = new Rectangle(6, 8);
         Console.WriteLine($"Area of Rectangle: {rectangle.GetArea():F2}");
     }
 }
