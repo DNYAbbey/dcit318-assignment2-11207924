@@ -1,0 +1,14 @@
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\bin\Debug\net9.0\Animal.exe
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\bin\Debug\net9.0\Animal.deps.json
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\bin\Debug\net9.0\Animal.runtimeconfig.json
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\bin\Debug\net9.0\Animal.dll
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\bin\Debug\net9.0\Animal.pdb
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.AssemblyInfoInputs.cache
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.AssemblyInfo.cs
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.csproj.CoreCompileInputs.cache
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.dll
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\refint\Animal.dll
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.pdb
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\Animal.genruntimeconfig.cache
+C:\Users\daisy\OneDrive\Documents\GitHub\dcit318-assignment2-11207924\Animal\obj\Debug\net9.0\ref\Animal.dll
